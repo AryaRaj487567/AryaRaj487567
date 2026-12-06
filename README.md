@@ -7,7 +7,7 @@
 </h1>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=30&duration=4500&pause=1800&color=00E5FF&center=true&vCenter=true&width=850&lines=Software+Engineer;Aspiring+AI/ML+Engineer;Generative+AI+LLMs+RAG;500%2B+DSA+Problems+Solved;Building+Scalable+Web+Applications" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=30&duration=4500&pause=1800&color=00E5FF&center=true&vCenter=true&width=850&lines=Software+Developer;Aspiring+AI/ML+Engineer;Generative+AI+LLMs+RAG;500%2B+DSA+Problems+Solved;Building+Scalable+Web+Applications" />
 </p>
 
 <p align="center">
