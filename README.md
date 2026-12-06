@@ -137,6 +137,52 @@
 
 ## 🚀 Featured Projects
 
+### 🎓 VertexLearn AI – AI-Powered Learning Management System
+
+- 🔹 Developed a full-stack learning platform with student, instructor, and admin modules.
+- 🔹 Built a course-aware AI Tutor using Retrieval-Augmented Generation (RAG).
+- 🔹 Integrated FAISS vector search and Google Gemini for contextual question answering.
+- 🔹 Implemented course enrollment, assignments, quizzes, certificates, and gamification.
+- 🔹 Implemented JWT authentication and role-based access control.
+- 🔹 Designed a dedicated FastAPI AI service integrated with the MERN backend.
+- 🔹 Deployed services across Vercel, Render, and Railway.
+
+🛠️ **Tech Stack:** React • Vite • Node.js • Express.js • MongoDB • Python • FastAPI • Google Gemini • FAISS • RAG • JWT • Docker
+
+🔗 [Live Demo](https://vertexlearn-ai.vercel.app) | [Source Code](https://github.com/AryaRaj487567/vertexlearn-ai)
+
+### 🔮 ForeSight – ML-Powered Demand & Inventory Intelligence
+
+- 🔹 Developed a machine learning system for retail demand forecasting and inventory optimization.
+- 🔹 Implemented automated data cleaning, exploratory data analysis, and feature engineering.
+- 🔹 Built Gradient Boosting models for SKU-level demand forecasting.
+- 🔹 Evaluated forecasting performance using rolling-origin backtesting and multiple error metrics.
+- 🔹 Generated eight-week demand forecasts with uncertainty intervals.
+- 🔹 Implemented inventory risk scoring, stockout detection, and overstock analysis.
+- 🔹 Developed reorder recommendations and working capital risk analysis.
+- 🔹 Built an interactive Streamlit dashboard and FastAPI REST service.
+
+🛠️ **Tech Stack:** Python • Pandas • NumPy • Scikit-learn • Matplotlib • Seaborn • Plotly • Streamlit • FastAPI • Pytest • Docker
+
+🔗 [Source Code](https://github.com/AryaRaj487567/foresight)
+
+### 🔄 StateSync – Real-Time Cross-Device State Synchronization Platform
+
+- 🔹 Developed a local-first web application for seamless cross-device workflow continuity.
+- 🔹 Implemented real-time synchronization using Socket.IO and WebSockets.
+- 🔹 Enabled offline persistence using IndexedDB and persistent mutation queues.
+- 🔹 Built a custom synchronization engine with field-level merging and conflict resolution.
+- 🔹 Implemented 18 categories of application state capture and restoration.
+- 🔹 Developed customizable dashboards with 10 interactive widget types.
+- 🔹 Implemented revision history, snapshot restoration, and session management.
+- 🔹 Configured automated integration testing, dependency auditing, and CI/CD pipelines.
+- 🔹 Developed the project for the SNH'26 Hackathon.
+
+🛠️ **Tech Stack:** React • TypeScript • Vite • Tailwind CSS • Node.js • Express.js • MongoDB • Socket.IO • Zustand • IndexedDB • Dexie.js • Zod • Vitest • GitHub Actions
+
+🔗 [Live Demo](https://statesync-ten.vercel.app) | [Source Code](https://github.com/AryaRaj487567/StateSync)
+
+
 ### 🏡 WanderLust – Full Stack Vacation Rental Platform
 
 - 🔹 Developed a full-stack vacation rental platform inspired by Airbnb using the MERN stack.
