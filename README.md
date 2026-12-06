@@ -24,17 +24,20 @@
 - 📊 Exploring **Machine Learning algorithms, Data Analysis, and Generative AI** through hands-on projects
 - 🌱 Always learning new technologies and contributing to real-world software projects
 
-## 💻 Currently Working With
+## 🚀 Currently Working With
 
-- MERN Stack
-- MongoDB Atlas
-- Express.js
-- React.js
-- Node.js
-- Bootstrap
-- Cloudinary
-- Render
-- Git & GitHub
+- 💻 Full-Stack Development using MERN, TypeScript & Next.js
+- ⚡ Real-Time Applications using Socket.IO & WebSockets
+- 🧠 Generative AI, LLM Integration & RAG Pipelines
+- 🔍 Semantic Search, FAISS & Text Embeddings
+- 🔄 State Management using Zustand & Redux Toolkit
+- 📱 Progressive Web Apps & Offline-First Architecture
+- 🗄️ MongoDB Atlas, IndexedDB & Dexie.js
+- 🔐 Authentication, Authorization & Web Security
+- 🧪 Automated Testing using Vitest, Supertest & Playwright
+- 🐳 Docker, GitHub Actions & CI/CD Pipelines
+- ☁️ Cloud Deployment using Vercel, Render & Railway
+- 🏗️ Scalable System Design & Local-First Architecture
 
 ## 🛠 Tech Stack
 
