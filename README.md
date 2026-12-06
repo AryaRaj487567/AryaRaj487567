@@ -164,7 +164,7 @@
 
 🛠️ **Tech Stack:** Python • Pandas • NumPy • Scikit-learn • Matplotlib • Seaborn • Plotly • Streamlit • FastAPI • Pytest • Docker
 
-🔗 [Source Code](https://github.com/AryaRaj487567/foresight)
+🔗 [Source Code](🔗 [Live Dashboard](https://foresight-7by7nwep5uyzadbew3cvud.streamlit.app/) | [Source Code](https://github.com/AryaRaj487567/foresight))
 
 ### 🔄 StateSync – Real-Time Cross-Device State Synchronization Platform
 
