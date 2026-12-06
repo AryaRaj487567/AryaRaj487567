@@ -183,16 +183,21 @@
 🔗 [Live Demo](https://statesync-ten.vercel.app) | [Source Code](https://github.com/AryaRaj487567/StateSync)
 
 
-### 🏡 WanderLust – Full Stack Vacation Rental Platform
+### ✍️ DevHash – Full-Stack Developer Blogging & Publishing Platform
 
-- 🔹 Developed a full-stack vacation rental platform inspired by Airbnb using the MERN stack.
-- 🔹 Implemented secure user authentication and authorization with Passport.js.
-- 🔹 Enabled property listing management with image uploads via Cloudinary.
-- 🔹 Integrated interactive maps using Leaflet and OpenStreetMap.
-- 🔹 Built a responsive UI with Bootstrap and EJS.
-- 🔹 Added reviews, ratings, and CRUD functionality for listings.
+- 🔹 Developed a MERN-based blogging platform designed for developers and technical writers.
+- 🔹 Implemented JWT authentication, password hashing, and persistent user sessions.
+- 🔹 Built a Markdown editor with real-time preview and code syntax highlighting.
+- 🔹 Implemented article creation, editing, deletion, drafts, and publishing workflows.
+- 🔹 Developed article search with debouncing and technology-based tag filtering.
+- 🔹 Built personalized author profiles, account settings, and content management dashboards.
+- 🔹 Implemented server-side authorization and ownership-based access control.
+- 🔹 Designed a responsive interface with light and dark themes.
+- 🔹 Deployed the frontend and backend on Render with MongoDB Atlas.
 
-**🛠️ Tech Stack:** MongoDB • Express.js • Node.js • EJS • Bootstrap • Passport.js • Cloudinary • Leaflet
+🛠️ **Tech Stack:** React • Vite • Node.js • Express.js • MongoDB • Mongoose • JWT • bcryptjs • Axios • React Router • Markdown • REST APIs
+
+🔗 [Live Demo](https://devhash-frontend.onrender.com) | [Source Code](https://github.com/AryaRaj487567/DevHash)
 
 ### 🛒 EnterpriseShop – MERN E-Commerce Platform
 
